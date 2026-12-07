@@ -1,0 +1,60 @@
+
+=== BG_00.webp  present=12 absent=0  (lossy mask: True)
+  PRESENT  M8_nuts_3                          part    edge= 217.0 tex= 27.9 conf=ok at [2612, 688]
+  PRESENT  hex nut style 1 gradeab_iso-7_BRep part    edge= 164.8 tex= 24.5 conf=ok at [2171, 1561]
+  PRESENT  M8_nuts_2                          part    edge= 190.7 tex= 27.8 conf=ok at [2677, 1959]
+  PRESENT  hex nut style 1 gradeab_iso-7_BRep part    edge= 166.6 tex= 29.2 conf=ok at [2806, 1028]
+  PRESENT  hex nut style 1 gradeab_iso-7_BRep part    edge= 138.4 tex= 22.1 conf=ok at [1545, 1072]
+  PRESENT  hex nut style 1 gradeab_iso-7_BRep part    edge= 129.9 tex= 17.9 conf=ok at [1632, 2011]
+  PRESENT  hex nut style 1 gradeab_iso-7_BRep part    edge= 455.4 tex= 36.1 conf=ok at [2542, 690]
+  PRESENT  large_washer_1                     washer  edge= 147.5 tex= 25.5 conf=ok at [2787, 988]
+  PRESENT  small_washer_1                     washer  edge= 108.7 tex= 25.4 conf=ok at [1551, 1024]
+  PRESENT  large_washer_2                     washer  edge= 140.3 tex= 21.6 conf=ok at [2161, 1518]
+  PRESENT  large_washer_3                     washer  edge= 132.8 tex= 23.1 conf=ok at [2662, 1927]
+  PRESENT  large_washer_5                     washer  edge= 122.1 tex= 18.2 conf=ok at [1632, 1984]
+  not visible in this CAD view: 19 parts
+
+=== BG_00_TestImage.png  present=10 absent=2  (lossy mask: True)
+  PRESENT  M8_nuts_3                          part    edge= 219.0 tex= 27.9 conf=ok at [2612, 688]
+  PRESENT  hex nut style 1 gradeab_iso-7_BRep part    edge= 164.4 tex= 24.2 conf=ok at [2171, 1561]
+  PRESENT  M8_nuts_2                          part    edge= 189.8 tex= 27.9 conf=ok at [2677, 1959]
+  ABSENT   hex nut style 1 gradeab_iso-7_BRep part    edge=   3.7 tex=  1.1 conf=ok at [2806, 1028]
+  PRESENT  hex nut style 1 gradeab_iso-7_BRep part    edge= 138.7 tex= 22.0 conf=ok at [1545, 1072]
+  PRESENT  hex nut style 1 gradeab_iso-7_BRep part    edge= 130.4 tex= 18.0 conf=ok at [1632, 2011]
+  PRESENT  hex nut style 1 gradeab_iso-7_BRep part    edge= 461.4 tex= 35.7 conf=ok at [2542, 690]
+  ABSENT   large_washer_1                     washer  edge=  14.3 tex=  5.1 conf=ok at [2787, 988]
+  PRESENT  small_washer_1                     washer  edge= 108.7 tex= 25.4 conf=ok at [1551, 1024]
+  PRESENT  large_washer_2                     washer  edge= 139.3 tex= 21.5 conf=ok at [2161, 1518]
+  PRESENT  large_washer_3                     washer  edge= 132.7 tex= 23.0 conf=ok at [2662, 1927]
+  PRESENT  large_washer_5                     washer  edge= 121.5 tex= 18.2 conf=ok at [1632, 1984]
+  not visible in this CAD view: 19 parts
+
+=== BG_00_TestImage2.png  present=12 absent=0  (lossy mask: True)
+  PRESENT  M8_nuts_3                          part    edge= 218.8 tex= 27.8 conf=ok at [2612, 688]
+  PRESENT  hex nut style 1 gradeab_iso-7_BRep part    edge= 165.1 tex= 22.0 conf=ok at [2171, 1561]
+  PRESENT  M8_nuts_2                          part    edge= 189.6 tex= 27.6 conf=ok at [2677, 1959]
+  PRESENT  hex nut style 1 gradeab_iso-7_BRep part    edge= 175.2 tex= 27.1 conf=ok at [2806, 1028]
+  PRESENT  hex nut style 1 gradeab_iso-7_BRep part    edge= 138.5 tex= 22.1 conf=ok at [1545, 1072]
+  PRESENT  hex nut style 1 gradeab_iso-7_BRep part    edge= 130.1 tex= 17.1 conf=ok at [1632, 2011]
+  PRESENT  hex nut style 1 gradeab_iso-7_BRep part    edge= 456.5 tex= 35.9 conf=ok at [2542, 690]
+  PRESENT  large_washer_1                     washer  edge= 138.2 tex= 23.4 conf=ok at [2787, 988]
+  PRESENT  small_washer_1                     washer  edge= 108.7 tex= 25.4 conf=ok at [1551, 1024]
+  PRESENT  large_washer_2                     washer  edge= 141.3 tex= 21.5 conf=ok at [2161, 1518]
+  PRESENT  large_washer_3                     washer  edge= 134.2 tex= 22.9 conf=ok at [2662, 1927]
+  PRESENT  large_washer_5                     washer  edge= 122.0 tex= 17.5 conf=ok at [1632, 1984]
+  not visible in this CAD view: 19 parts
+
+=== BG_00_TestImage3.webp  present=11 absent=1  (lossy mask: True)
+  PRESENT  M8_nuts_3                          part    edge= 217.9 tex= 27.6 conf=ok at [2612, 688]
+  PRESENT  hex nut style 1 gradeab_iso-7_BRep part    edge= 165.4 tex= 21.7 conf=ok at [2171, 1561]
+  PRESENT  M8_nuts_2                          part    edge= 190.0 tex= 27.4 conf=ok at [2677, 1959]
+  PRESENT  hex nut style 1 gradeab_iso-7_BRep part    edge= 166.3 tex= 29.0 conf=ok at [2806, 1028]
+  ABSENT   hex nut style 1 gradeab_iso-7_BRep part    edge= 102.6 tex= 10.5 conf=ok at [1545, 1072]
+  PRESENT  hex nut style 1 gradeab_iso-7_BRep part    edge= 130.4 tex= 17.1 conf=ok at [1632, 2011]
+  PRESENT  hex nut style 1 gradeab_iso-7_BRep part    edge= 462.0 tex= 35.5 conf=ok at [2542, 690]
+  PRESENT  large_washer_1                     washer  edge= 146.2 tex= 26.9 conf=ok at [2787, 988]
+  PRESENT  small_washer_1                     washer  edge= 104.2 tex= 17.8 conf=ok at [1551, 1024]
+  PRESENT  large_washer_2                     washer  edge= 142.4 tex= 22.3 conf=ok at [2161, 1518]
+  PRESENT  large_washer_3                     washer  edge= 134.0 tex= 22.7 conf=ok at [2662, 1927]
+  PRESENT  large_washer_5                     washer  edge= 122.1 tex= 17.4 conf=ok at [1632, 1984]
+  not visible in this CAD view: 19 parts

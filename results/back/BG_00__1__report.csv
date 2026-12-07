@@ -1,0 +1,7 @@
+part,kind,mask_label,status,edge_score,texture,confidence,center_xy,area_px,name_is_approximate
+Nuts_M10_1,part,14,PRESENT,220.2,32.1,ok,"[565, 1388]",1271,True
+Bolts_M8_4,part,28,PRESENT,108.4,26.5,ok,"[1138, 1234]",9544,False
+Bolts_M8_3,part,29,PRESENT,101.3,30.9,ok,"[1813, 1229]",9575,False
+Bolts_M8_2,part,30,ABSENT,35.8,8.7,ok,"[1132, 721]",8523,False
+Bolts_M8_1,part,31,ABSENT,48.6,11.3,low,"[1829, 723]",9358,False
+Nuts_M10_3,washer,12,PRESENT,208.4,33.8,ok,"[572, 1408]",3324,True

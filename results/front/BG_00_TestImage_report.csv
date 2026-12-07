@@ -1,0 +1,13 @@
+part,kind,mask_label,status,edge_score,texture,confidence,center_xy,area_px,name_is_approximate
+M8_nuts_3,part,16,PRESENT,219.0,27.9,ok,"[2612, 688]",3997,True
+hex nut style 1 gradeab_iso-7_BRep_1.019,part,22,PRESENT,164.4,24.2,ok,"[2171, 1561]",20527,False
+M8_nuts_2,part,21,PRESENT,189.8,27.9,ok,"[2677, 1959]",14592,False
+hex nut style 1 gradeab_iso-7_BRep_1.021,part,24,ABSENT,3.7,1.1,ok,"[2806, 1028]",25060,False
+hex nut style 1 gradeab_iso-7_BRep_1.020,part,23,PRESENT,138.7,22.0,ok,"[1545, 1072]",26398,False
+hex nut style 1 gradeab_iso-7_BRep_1.004,part,28,PRESENT,130.4,18.0,ok,"[1632, 2011]",14232,False
+hex nut style 1 gradeab_iso-7_BRep_1.028,part,32,PRESENT,461.4,35.7,ok,"[2542, 690]",3779,True
+large_washer_1,washer,10,ABSENT,14.3,5.1,ok,"[2787, 988]",31897,True
+small_washer_1,washer,5,PRESENT,108.7,25.4,ok,"[1551, 1024]",30239,True
+large_washer_2,washer,9,PRESENT,139.4,21.5,ok,"[2161, 1518]",22984,True
+large_washer_3,washer,8,PRESENT,132.6,23.0,ok,"[2662, 1927]",19309,True
+large_washer_5,washer,6,PRESENT,121.4,18.2,ok,"[1632, 1984]",22679,True

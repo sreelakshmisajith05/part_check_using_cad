@@ -1,0 +1,219 @@
+{
+ "real_image": "BG_00_TestImage.png",
+ "thresholds": {
+  "edge_score": 75.0,
+  "texture": 14.0
+ },
+ "noise_floor": 0.3,
+ "lossy_mask": true,
+ "parts": [
+  {
+   "part": "M8_nuts_3",
+   "kind": "part",
+   "mask_label": 16,
+   "status": "PRESENT",
+   "edge_score": 219.0,
+   "texture": 27.9,
+   "confidence": "ok",
+   "center_xy": [
+    2612,
+    688
+   ],
+   "area_px": 3997,
+   "name_is_approximate": true
+  },
+  {
+   "part": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+   "kind": "part",
+   "mask_label": 22,
+   "status": "PRESENT",
+   "edge_score": 164.4,
+   "texture": 24.2,
+   "confidence": "ok",
+   "center_xy": [
+    2171,
+    1561
+   ],
+   "area_px": 20527,
+   "name_is_approximate": false
+  },
+  {
+   "part": "M8_nuts_2",
+   "kind": "part",
+   "mask_label": 21,
+   "status": "PRESENT",
+   "edge_score": 189.8,
+   "texture": 27.9,
+   "confidence": "ok",
+   "center_xy": [
+    2677,
+    1959
+   ],
+   "area_px": 14592,
+   "name_is_approximate": false
+  },
+  {
+   "part": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+   "kind": "part",
+   "mask_label": 24,
+   "status": "ABSENT",
+   "edge_score": 3.7,
+   "texture": 1.1,
+   "confidence": "ok",
+   "center_xy": [
+    2806,
+    1028
+   ],
+   "area_px": 25060,
+   "name_is_approximate": false
+  },
+  {
+   "part": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+   "kind": "part",
+   "mask_label": 23,
+   "status": "PRESENT",
+   "edge_score": 138.7,
+   "texture": 22.0,
+   "confidence": "ok",
+   "center_xy": [
+    1545,
+    1072
+   ],
+   "area_px": 26398,
+   "name_is_approximate": false
+  },
+  {
+   "part": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+   "kind": "part",
+   "mask_label": 28,
+   "status": "PRESENT",
+   "edge_score": 130.4,
+   "texture": 18.0,
+   "confidence": "ok",
+   "center_xy": [
+    1632,
+    2011
+   ],
+   "area_px": 14232,
+   "name_is_approximate": false
+  },
+  {
+   "part": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+   "kind": "part",
+   "mask_label": 32,
+   "status": "PRESENT",
+   "edge_score": 461.4,
+   "texture": 35.7,
+   "confidence": "ok",
+   "center_xy": [
+    2542,
+    690
+   ],
+   "area_px": 3779,
+   "name_is_approximate": true
+  },
+  {
+   "part": "large_washer_1",
+   "kind": "washer",
+   "mask_label": 10,
+   "status": "ABSENT",
+   "edge_score": 14.3,
+   "texture": 5.1,
+   "confidence": "ok",
+   "center_xy": [
+    2787,
+    988
+   ],
+   "area_px": 31897,
+   "name_is_approximate": true
+  },
+  {
+   "part": "small_washer_1",
+   "kind": "washer",
+   "mask_label": 5,
+   "status": "PRESENT",
+   "edge_score": 108.7,
+   "texture": 25.4,
+   "confidence": "ok",
+   "center_xy": [
+    1551,
+    1024
+   ],
+   "area_px": 30239,
+   "name_is_approximate": true
+  },
+  {
+   "part": "large_washer_2",
+   "kind": "washer",
+   "mask_label": 9,
+   "status": "PRESENT",
+   "edge_score": 139.4,
+   "texture": 21.5,
+   "confidence": "ok",
+   "center_xy": [
+    2161,
+    1518
+   ],
+   "area_px": 22984,
+   "name_is_approximate": true
+  },
+  {
+   "part": "large_washer_3",
+   "kind": "washer",
+   "mask_label": 8,
+   "status": "PRESENT",
+   "edge_score": 132.6,
+   "texture": 23.0,
+   "confidence": "ok",
+   "center_xy": [
+    2662,
+    1927
+   ],
+   "area_px": 19309,
+   "name_is_approximate": true
+  },
+  {
+   "part": "large_washer_5",
+   "kind": "washer",
+   "mask_label": 6,
+   "status": "PRESENT",
+   "edge_score": 121.4,
+   "texture": 18.2,
+   "confidence": "ok",
+   "center_xy": [
+    1632,
+    1984
+   ],
+   "area_px": 22679,
+   "name_is_approximate": true
+  }
+ ],
+ "structural_parts_ignored": [
+  "box"
+ ],
+ "not_visible_in_this_view": [
+  "side_cover",
+  "slanted_plate",
+  "small_washer_2",
+  "large_washer_4",
+  "M10_nuts_5",
+  "M10_nuts_4",
+  "M10_nuts_3",
+  "M10_nuts_2",
+  "M10_nuts_1",
+  "M8_nuts_6",
+  "M8_nuts_5",
+  "M8_nuts_4",
+  "M8_nuts_1",
+  "hex nut style 1 gradeab_iso-7_BRep_1.017",
+  "hex nut style 1 gradeab_iso-7_BRep_1.018",
+  "hex nut style 1 gradeab_iso-7_BRep_1.003",
+  "hex nut style 1 gradeab_iso-7_BRep_1.001",
+  "hex nut style 1 gradeab_iso-7_BRep_1.002",
+  "hex nut style 1 gradeab_iso-7_BRep_1.027"
+ ],
+ "summary": {
+  "present": 10,
+  "absent": 2
+ }
+}

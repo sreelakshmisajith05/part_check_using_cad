@@ -1,0 +1,9 @@
+
+=== BG_00__1_.png  present=4 absent=2  (lossy mask: True)
+  PRESENT  Nuts_M10_1                         part    edge= 220.0 tex= 32.7 conf=ok at [565, 1388]
+  PRESENT  Bolts_M8_4                         part    edge= 108.9 tex= 26.5 conf=ok at [1138, 1234]
+  PRESENT  Bolts_M8_3                         part    edge= 102.0 tex= 31.0 conf=ok at [1813, 1229]
+  ABSENT   Bolts_M8_2                         part    edge=  35.7 tex=  8.7 conf=ok at [1132, 721]
+  ABSENT   Bolts_M8_1                         part    edge=  48.8 tex= 11.1 conf=ok at [1829, 723]
+  PRESENT  Nuts_M10_3                         washer  edge= 207.8 tex= 37.7 conf=ok at [572, 1408]
+  not visible in this CAD view: 24 parts

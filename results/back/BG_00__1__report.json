@@ -1,0 +1,135 @@
+{
+ "real_image": "BG_00__1_.png",
+ "thresholds": {
+  "edge_score": 75.0,
+  "texture": 14.0
+ },
+ "noise_floor": 0.489,
+ "lossy_mask": true,
+ "parts": [
+  {
+   "part": "Nuts_M10_1",
+   "kind": "part",
+   "mask_label": 14,
+   "status": "PRESENT",
+   "edge_score": 220.2,
+   "texture": 32.1,
+   "confidence": "ok",
+   "center_xy": [
+    565,
+    1388
+   ],
+   "area_px": 1271,
+   "name_is_approximate": true
+  },
+  {
+   "part": "Bolts_M8_4",
+   "kind": "part",
+   "mask_label": 28,
+   "status": "PRESENT",
+   "edge_score": 108.4,
+   "texture": 26.5,
+   "confidence": "ok",
+   "center_xy": [
+    1138,
+    1234
+   ],
+   "area_px": 9544,
+   "name_is_approximate": false
+  },
+  {
+   "part": "Bolts_M8_3",
+   "kind": "part",
+   "mask_label": 29,
+   "status": "PRESENT",
+   "edge_score": 101.3,
+   "texture": 30.9,
+   "confidence": "ok",
+   "center_xy": [
+    1813,
+    1229
+   ],
+   "area_px": 9575,
+   "name_is_approximate": false
+  },
+  {
+   "part": "Bolts_M8_2",
+   "kind": "part",
+   "mask_label": 30,
+   "status": "ABSENT",
+   "edge_score": 35.8,
+   "texture": 8.7,
+   "confidence": "ok",
+   "center_xy": [
+    1132,
+    721
+   ],
+   "area_px": 8523,
+   "name_is_approximate": false
+  },
+  {
+   "part": "Bolts_M8_1",
+   "kind": "part",
+   "mask_label": 31,
+   "status": "ABSENT",
+   "edge_score": 48.6,
+   "texture": 11.3,
+   "confidence": "low",
+   "center_xy": [
+    1829,
+    723
+   ],
+   "area_px": 9358,
+   "name_is_approximate": false
+  },
+  {
+   "part": "Nuts_M10_3",
+   "kind": "washer",
+   "mask_label": 12,
+   "status": "PRESENT",
+   "edge_score": 208.4,
+   "texture": 33.8,
+   "confidence": "ok",
+   "center_xy": [
+    572,
+    1408
+   ],
+   "area_px": 3324,
+   "name_is_approximate": true
+  }
+ ],
+ "structural_parts_ignored": [
+  "Side cover-1",
+  "Box"
+ ],
+ "not_visible_in_this_view": [
+  "Side cover 2",
+  "Large_washer-2",
+  "Large_washer-3",
+  "Large_washer-4",
+  "Large_washer-5",
+  "Large_washer-1",
+  "Small_Washer_2",
+  "Small_Washer_1",
+  "Nuts_M10_5",
+  "Nuts_M10_4",
+  "Nuts_M10_2",
+  "Bolts_M10_5",
+  "Bolts_M10_4",
+  "Bolts_M10_3",
+  "Bolts_M10_2",
+  "Bolts_M10_1",
+  "Nuts_M8_6",
+  "Nuts_M8_5",
+  "Nuts_M8_4",
+  "Nuts_M8_3",
+  "Nuts_M8_2",
+  "Nuts_M8_1",
+  "Bolts_M8_6",
+  "Bolts_M8_5"
+ ],
+ "summary": {
+  "present": 4,
+  "absent": 2
+ }
+}
